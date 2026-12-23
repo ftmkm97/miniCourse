@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Family Memory</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">A little place for the people we love</p>
+      <h1>Family Memory</h1>
+      <p class="welcome">Hello, Margaret. It’s lovely to spend a little time together.</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="family-section" aria-labelledby="family-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Your family</p>
+        <h2 id="family-heading">Familiar faces</h2>
+        <p>Here are a few of the people who make your days brighter.</p>
+      </div>
+
+      <div class="family-search">
+        <label for="family-search-input">Find a family member by name</label>
+        <input id="family-search-input" type="search" placeholder="For example, Anna" aria-describedby="family-search-status">
+        <p id="family-search-status" class="family-search-status" role="status" aria-live="polite" hidden>No family member found.</p>
+      </div>
+      <div class="family-grid">
+        <article class="family-card">
+          <div class="photo-placeholder photo-rose" role="img" aria-label="Photo placeholder for Anna">
+            <span class="photo-icon" aria-hidden="true">A</span><span>Family photo</span>
+          </div>
+          <div class="card-copy">
+            <p class="relationship">Your daughter</p>
+            <h3>Anna</h3>
+            <p>Anna is your daughter. She loves bringing you roses from her garden.</p>
+          </div>
+        </article>
+
+        <article class="family-card">
+          <div class="photo-placeholder photo-sky" role="img" aria-label="Photo placeholder for David">
+            <span class="photo-icon" aria-hidden="true">D</span><span>Family photo</span>
+          </div>
+          <div class="card-copy">
+            <p class="relationship">Your son</p>
+            <h3>David</h3>
+            <p>David is your son. He remembers the quiet fishing mornings you shared.</p>
+          </div>
+        </article>
+
+        <article class="family-card">
+          <div class="photo-placeholder photo-sun" role="img" aria-label="Photo placeholder for Lily">
+            <span class="photo-icon" aria-hidden="true">L</span><span>Family photo</span>
+          </div>
+          <div class="card-copy">
+            <p class="relationship">Your granddaughter</p>
+            <h3>Lily</h3>
+            <p>Lily is Anna's daughter. She loves baking your apple cake together.</p>
+          </div>
+        </article>
+
+        <article class="family-card">
+          <div class="photo-placeholder photo-leaf" role="img" aria-label="Photo placeholder for James">
+            <span class="photo-icon" aria-hidden="true">J</span><span>Family photo</span>
+          </div>
+          <div class="card-copy">
+            <p class="relationship">Your grandson</p>
+            <h3>James</h3>
+            <p>James is David's son. He enjoys hearing your stories about the seaside.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="events-section" aria-labelledby="events-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Coming up</p>
+        <h2 id="events-heading">Upcoming Events</h2>
+        <p>A few lovely things to look forward to.</p>
+      </div>
+
+      <div class="event-filters" role="group" aria-label="Filter upcoming events by category">
+        <button class="event-filter is-active" type="button" data-filter="all" aria-pressed="true">All Events</button>
+        <button class="event-filter" type="button" data-filter="family-visits" aria-pressed="false">Family Visits</button>
+        <button class="event-filter" type="button" data-filter="birthdays" aria-pressed="false">Birthdays</button>
+        <button class="event-filter" type="button" data-filter="appointments" aria-pressed="false">Appointments</button>
+      </div>
+      <div class="event-grid">
+<article class="event-card" data-category="family-visits">
+          <div class="event-copy">
+            <p class="event-category">Family Visits</p>
+            <h3>Tea with Anna</h3>
+            <p class="event-date">January 6, 2027 · 2:00 PM</p>
+            <p>Anna is coming by for tea and a chat about her garden.</p>
+          </div>
+        </article>
+
+<article class="event-card" data-category="birthdays">
+          <div class="event-copy">
+            <p class="event-category">Birthdays</p>
+            <h3>Lily’s Birthday Lunch</h3>
+            <p class="event-date">January 12, 2027 · 12:30 PM</p>
+            <p>Join Lily and the family for lunch and birthday cake.</p>
+          </div>
+        </article>
+
+<article class="event-card" data-category="appointments">
+          <div class="event-copy">
+            <p class="event-category">Appointments</p>
+            <h3>Eye Check-up</h3>
+            <p class="event-date">January 19, 2027 · 10:00 AM</p>
+            <p>Your regular eye appointment at Green Street Clinic.</p>
+          </div>
+        </article>
+
+<article class="event-card" data-category="family-visits">
+          <div class="event-copy">
+            <p class="event-category">Family Visits</p>
+            <h3>Sunday Lunch with David</h3>
+            <p class="event-date">January 24, 2027 · 1:00 PM</p>
+            <p>David will bring lunch and share news from the family.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Thinking of you, Margaret. You are loved every day.</p>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
